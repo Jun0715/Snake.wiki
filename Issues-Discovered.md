@@ -12,17 +12,17 @@
 ***
 
 
-Team leader, Loh Yong Jun add the comments from 
+### Team leader, Loh Yong Jun add the comments from 
 1. Line 76 - 95
 2. Line 144 - 155
 3. Line 195 - 215
 
-Team member, Harold Mah Wei Jing add the comments from
+### Team member, Harold Mah Wei Jing add the comments from
 1. Line 52 - 74
 2. Line 97 - 120
 3. Line 158 - 171 
 
-Team member, Chua Chung Long add the comments from
+### Team member, Chua Chung Long add the comments from
 1. Line 10 - 50
 2. Line 122 - 143
 3. Line 173 - 193
