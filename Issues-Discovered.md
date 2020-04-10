@@ -6,4 +6,4 @@ The issue that found:
 3. The distance of "*" is different when Upward and Downward
 4. There is a limit time to eat money
 5. There is no use for a white line next to the money
-6. "Game Over" and score does not exist when lost the game
+6. if using Xamarin Studio to open, "Game Over" and score does not exist when lost the game 
