@@ -8,7 +8,7 @@
 
 4. If using Xamarin Studio to open, "Game Over" and score does not pop up when lost the game
 
-
+5. After the add feature of the snake hit the obstacle, the obstacle is disappear but still can be hit by snake. But after i fix it, this issue is fixed.
 ***
 
 
