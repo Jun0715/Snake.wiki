@@ -1,4 +1,4 @@
-# The issue that found:
+# The issues that found:
 
 1. The speed of the snake faster when the snake go upward and downward than move to the left and right
 
@@ -6,7 +6,7 @@
 
 3. If using Xamarin Studio to open, "Game Over" and score does not pop up when lost the game
 
-4. After the add feature of the snake hit the obstacle, the obstacle is disappear but still can be hit by snake. But after i fix it, this issue is fixed.
+4. After the adding the feature that the snake can hit the obstacle, the obstacles will disappear but still can be hit by snake when it is disappeared but now the issue is fixed.
 ***
 
 
