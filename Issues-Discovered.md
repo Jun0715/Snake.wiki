@@ -4,11 +4,9 @@
 
 2. The distance of "*" is different when the snake go upward and downward
 
-3. If using Xamarin Studio to open, there is no function for a white line next to the food
+3. If using Xamarin Studio to open, "Game Over" and score does not pop up when lost the game
 
-4. If using Xamarin Studio to open, "Game Over" and score does not pop up when lost the game
-
-5. After the add feature of the snake hit the obstacle, the obstacle is disappear but still can be hit by snake. But after i fix it, this issue is fixed.
+4. After the add feature of the snake hit the obstacle, the obstacle is disappear but still can be hit by snake. But after i fix it, this issue is fixed.
 ***
 
 
